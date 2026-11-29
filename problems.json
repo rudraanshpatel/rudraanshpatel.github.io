@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-24T22:32:32Z",
-  "count": 4124,
+  "updated": "2026-11-29T07:37:40Z",
+  "count": 4128,
   "problems": [
     {
       "id": 1,
@@ -28869,6 +28869,34 @@
       "slug": "minimum-operations-to-make-mountain-array-ii",
       "difficulty": "Hard",
       "premium": true
+    },
+    {
+      "id": 4125,
+      "title": "Find the Mirror Exception",
+      "slug": "find-the-mirror-exception",
+      "difficulty": "Easy",
+      "premium": false
+    },
+    {
+      "id": 4126,
+      "title": "Count Valid K-Distance Strings",
+      "slug": "count-valid-k-distance-strings",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4127,
+      "title": "Maximum Billboard Revenue",
+      "slug": "maximum-billboard-revenue",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4128,
+      "title": "Weighted Range Sum Queries",
+      "slug": "weighted-range-sum-queries",
+      "difficulty": "Hard",
+      "premium": false
     }
   ]
 }
