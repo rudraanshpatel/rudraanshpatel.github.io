@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T07:37:40Z",
-  "count": 4128,
+  "updated": "2026-12-02T02:50:43Z",
+  "count": 4129,
   "problems": [
     {
       "id": 1,
@@ -468,7 +468,7 @@
       "id": 67,
       "title": "Add Binary",
       "slug": "add-binary",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "premium": false
     },
     {
@@ -28897,6 +28897,13 @@
       "slug": "weighted-range-sum-queries",
       "difficulty": "Hard",
       "premium": false
+    },
+    {
+      "id": 4129,
+      "title": "Count K-Products in Range",
+      "slug": "count-k-products-in-range",
+      "difficulty": "Hard",
+      "premium": true
     }
   ]
 }
