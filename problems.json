@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T02:50:43Z",
-  "count": 4129,
+  "updated": "2026-12-05T20:37:58Z",
+  "count": 4133,
   "problems": [
     {
       "id": 1,
@@ -28904,6 +28904,34 @@
       "slug": "count-k-products-in-range",
       "difficulty": "Hard",
       "premium": true
+    },
+    {
+      "id": 4130,
+      "title": "Time Needed to Receive Candy",
+      "slug": "time-needed-to-receive-candy",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4131,
+      "title": "Decrypt the Message",
+      "slug": "decrypt-the-message",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4132,
+      "title": "Valid Prefix Sum Rearrangement",
+      "slug": "valid-prefix-sum-rearrangement",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4133,
+      "title": "Longest Mirror Subsequence",
+      "slug": "longest-mirror-subsequence",
+      "difficulty": "Hard",
+      "premium": false
     }
   ]
 }
