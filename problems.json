@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T20:37:58Z",
-  "count": 4133,
+  "updated": "2026-12-06T07:44:07Z",
+  "count": 4137,
   "problems": [
     {
       "id": 1,
@@ -28930,6 +28930,34 @@
       "id": 4133,
       "title": "Longest Mirror Subsequence",
       "slug": "longest-mirror-subsequence",
+      "difficulty": "Hard",
+      "premium": false
+    },
+    {
+      "id": 4134,
+      "title": "K-Step Array Simulation",
+      "slug": "k-step-array-simulation",
+      "difficulty": "Easy",
+      "premium": false
+    },
+    {
+      "id": 4135,
+      "title": "Minimum Steps to Target Cell",
+      "slug": "minimum-steps-to-target-cell",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4136,
+      "title": "Minimum Operations to Make Array Palindromic",
+      "slug": "minimum-operations-to-make-array-palindromic",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4137,
+      "title": "Sort Array Using Prefix Reversals II",
+      "slug": "sort-array-using-prefix-reversals-ii",
       "difficulty": "Hard",
       "premium": false
     }
