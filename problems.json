@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T07:44:07Z",
-  "count": 4137,
+  "updated": "2026-12-08T18:40:34Z",
+  "count": 4138,
   "problems": [
     {
       "id": 1,
@@ -28960,6 +28960,13 @@
       "slug": "sort-array-using-prefix-reversals-ii",
       "difficulty": "Hard",
       "premium": false
+    },
+    {
+      "id": 4138,
+      "title": "Minimum Operations to Achieve at Least K Peaks II",
+      "slug": "minimum-operations-to-achieve-at-least-k-peaks-ii",
+      "difficulty": "Hard",
+      "premium": true
     }
   ]
 }
