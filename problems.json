@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T18:40:34Z",
-  "count": 4138,
+  "updated": "2026-12-13T04:35:39Z",
+  "count": 4142,
   "problems": [
     {
       "id": 1,
@@ -28967,6 +28967,34 @@
       "slug": "minimum-operations-to-achieve-at-least-k-peaks-ii",
       "difficulty": "Hard",
       "premium": true
+    },
+    {
+      "id": 4139,
+      "title": "Longest Subsequence With Prime Differences I",
+      "slug": "longest-subsequence-with-prime-differences-i",
+      "difficulty": "Easy",
+      "premium": false
+    },
+    {
+      "id": 4140,
+      "title": "Count Pairs With Equal Digit Sum and Index Gap",
+      "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4141,
+      "title": "Longest Subsequence With Prime Differences II",
+      "slug": "longest-subsequence-with-prime-differences-ii",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4142,
+      "title": "Smallest Balanced Split Queries",
+      "slug": "smallest-balanced-split-queries",
+      "difficulty": "Hard",
+      "premium": false
     }
   ]
 }
