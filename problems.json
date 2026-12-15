@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T04:35:39Z",
-  "count": 4142,
+  "updated": "2026-12-15T14:02:49Z",
+  "count": 4143,
   "problems": [
     {
       "id": 1,
@@ -28995,6 +28995,13 @@
       "slug": "smallest-balanced-split-queries",
       "difficulty": "Hard",
       "premium": false
+    },
+    {
+      "id": 4143,
+      "title": "Minimum Moves to Reach Target With a Pawn",
+      "slug": "minimum-moves-to-reach-target-with-a-pawn",
+      "difficulty": "Hard",
+      "premium": true
     }
   ]
 }
