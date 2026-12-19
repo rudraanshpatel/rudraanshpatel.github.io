@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T14:02:49Z",
-  "count": 4143,
+  "updated": "2026-12-19T21:26:33Z",
+  "count": 4147,
   "problems": [
     {
       "id": 1,
@@ -29002,6 +29002,34 @@
       "slug": "minimum-moves-to-reach-target-with-a-pawn",
       "difficulty": "Hard",
       "premium": true
+    },
+    {
+      "id": 4144,
+      "title": "Sum of Subarray Extremum Ratios I",
+      "slug": "sum-of-subarray-extremum-ratios-i",
+      "difficulty": "Easy",
+      "premium": false
+    },
+    {
+      "id": 4145,
+      "title": "Count Subarrays With Exactly Two Equal Endpoints",
+      "slug": "count-subarrays-with-exactly-two-equal-endpoints",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4146,
+      "title": "Maximum Score With Switching and Decay Penalties I",
+      "slug": "maximum-score-with-switching-and-decay-penalties-i",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4147,
+      "title": "Sum of Subarray Extremum Ratios II",
+      "slug": "sum-of-subarray-extremum-ratios-ii",
+      "difficulty": "Hard",
+      "premium": false
     }
   ]
 }
