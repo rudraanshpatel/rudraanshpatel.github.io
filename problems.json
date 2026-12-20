@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T21:26:33Z",
-  "count": 4147,
+  "updated": "2026-12-20T05:13:05Z",
+  "count": 4151,
   "problems": [
     {
       "id": 1,
@@ -29028,6 +29028,34 @@
       "id": 4147,
       "title": "Sum of Subarray Extremum Ratios II",
       "slug": "sum-of-subarray-extremum-ratios-ii",
+      "difficulty": "Hard",
+      "premium": false
+    },
+    {
+      "id": 4148,
+      "title": "Total Character Score",
+      "slug": "total-character-score",
+      "difficulty": "Easy",
+      "premium": false
+    },
+    {
+      "id": 4149,
+      "title": "Sum of Subarray Extremum Ratios III",
+      "slug": "sum-of-subarray-extremum-ratios-iii",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4150,
+      "title": "Count Good Arrays",
+      "slug": "count-good-arrays",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4151,
+      "title": "Sum of Subarray Extremum Ratios IV",
+      "slug": "sum-of-subarray-extremum-ratios-iv",
       "difficulty": "Hard",
       "premium": false
     }
