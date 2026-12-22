@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T05:13:05Z",
-  "count": 4151,
+  "updated": "2026-12-22T14:14:37Z",
+  "count": 4152,
   "problems": [
     {
       "id": 1,
@@ -29058,6 +29058,13 @@
       "slug": "sum-of-subarray-extremum-ratios-iv",
       "difficulty": "Hard",
       "premium": false
+    },
+    {
+      "id": 4152,
+      "title": "Maximum Score With Switching and Decay Penalties II",
+      "slug": "maximum-score-with-switching-and-decay-penalties-ii",
+      "difficulty": "Hard",
+      "premium": true
     }
   ]
 }
