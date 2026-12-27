@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T14:14:37Z",
-  "count": 4152,
+  "updated": "2026-12-27T05:55:03Z",
+  "count": 4156,
   "problems": [
     {
       "id": 1,
@@ -29065,6 +29065,34 @@
       "slug": "maximum-score-with-switching-and-decay-penalties-ii",
       "difficulty": "Hard",
       "premium": true
+    },
+    {
+      "id": 4153,
+      "title": "Maximum Reachable Level",
+      "slug": "maximum-reachable-level",
+      "difficulty": "Easy",
+      "premium": false
+    },
+    {
+      "id": 4154,
+      "title": "Permutation Difference Between Two Strings II",
+      "slug": "permutation-difference-between-two-strings-ii",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4155,
+      "title": "Number of Subarrays With Bitwise AND Equal to GCD I",
+      "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-i",
+      "difficulty": "Medium",
+      "premium": false
+    },
+    {
+      "id": 4156,
+      "title": "Number of Subarrays With Bitwise AND Equal to GCD II",
+      "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
+      "difficulty": "Hard",
+      "premium": false
     }
   ]
 }
