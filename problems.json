@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T05:55:03Z",
-  "count": 4156,
+  "updated": "2026-12-29T20:04:16Z",
+  "count": 4157,
   "problems": [
     {
       "id": 1,
@@ -29093,6 +29093,13 @@
       "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
       "difficulty": "Hard",
       "premium": false
+    },
+    {
+      "id": 4157,
+      "title": "Maximum Length of Stable Subarray After One Swap",
+      "slug": "maximum-length-of-stable-subarray-after-one-swap",
+      "difficulty": "Hard",
+      "premium": true
     }
   ]
 }
